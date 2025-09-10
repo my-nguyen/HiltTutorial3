@@ -54,4 +54,5 @@ dependencies {
     implementation(libs.hilt.android)
     implementation(libs.hilt.compiler)
     kapt(libs.hilt.compiler)
+    testImplementation(libs.mockito)
 }
